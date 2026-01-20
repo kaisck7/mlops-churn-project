@@ -1,6 +1,6 @@
 venv/
 __pycache__/
 *.pyc
-*.pkl
 mlruns/
-data/processed/
+data/processed/*
+!data/processed/*.dvc

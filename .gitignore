@@ -1,8 +1,50 @@
+# --------------------------
+# Environnement Python
+# --------------------------
 venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# --------------------------
+# IDE / OS files
+# --------------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --------------------------
+# MLflow
+# --------------------------
 mlruns/
+
+# --------------------------
+# DVC
+# Processed data
 data/processed/*
 !data/processed/*.dvc
-.DS_Store
-data/.DS_Store
+
+# Raw data
+data/raw/*
+!data/raw/*.dvc  # si tu trackes les raw datasets avec DVC
+
+# --------------------------
+# Logs et checkpoints
+# --------------------------
+*.log
+*.ckpt
+*.h5
+*.pt
+
+# --------------------------
+# Jupyter / Notebook
+# --------------------------
+.ipynb_checkpoints/
+
+# --------------------------
+# Misc
+# --------------------------
+*.tmp
+*.bak

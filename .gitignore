@@ -4,3 +4,5 @@ __pycache__/
 mlruns/
 data/processed/*
 !data/processed/*.dvc
+.DS_Store
+data/.DS_Store
